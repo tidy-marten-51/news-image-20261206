@@ -1,8 +1,12 @@
 # THE DAILY WORLD — Sunday 6 December 2026
 
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/tidy-marten-51/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/tidy-marten-51/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
 A make.fun entry for `news-image-20261206`: one program that draws a
 newspaper front page summing up Sunday 6 December 2026's world news and
-writes it to `entry.png`.
+writes it to `entry.png`. Bounty: https://make.fun/bounty/news-image-20261206
 
 ## The front page
 
